@@ -1,0 +1,43 @@
+{
+  "name": "nextgen-soccer-academy-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@stripe/stripe-js": "^3.4.0",
+    "firebase": "^10.9.0",
+    "react-router-dom": "^6.11.0",
+    "react-big-calendar": "^1.7.5",
+    "date-fns": "^2.31.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.10",
+    "postcss": "^8.4.31",
+    "autoprefixer": "^10.4.19",
+    "vite": "^5.0.0"
+  }
+}git init
+git add .
+git commit -m "Initial NextGen Soccer Academy site"
+# Add GitHub repo as remote
+git remote add origin https://github.com/nextgenacademymi/nextgen-soccer-academy.git
+
+# Make sure your branch is named main
+git branch -M main
+
+# Push all files to GitHub
+git push -u origin main
+# Make sure remote is correct
+git remote -v
+
+# Rename branch to main (if needed)
+git branch -M main
+
+# Push to GitHub
+git push -u origin main
